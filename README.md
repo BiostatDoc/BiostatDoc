@@ -16,3 +16,11 @@ Here are some ideas to get you started:
 -->
 
 I am a biostatistics professor interested in the development of tools for instruction, curriculum management, and administration.  
+
+## Projects
+
+[GMSS](https://github.com/BiostatDoc/gmss) is a Generalized Model Specification System for Stata users.  This is under review and will be made public before the end of Spring 2027.
+
+
+
+
